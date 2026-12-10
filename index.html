@@ -2,10 +2,11 @@
 <html lang="en">
 <head>
 <script>
-/* Optional: if your work network blocks WebRTC, add a TURN relay here, e.g.
-window.BITSTRIKE_PEER={config:{iceServers:[{urls:"stun:stun.l.google.com:19302"},
-  {urls:["turn:YOUR_TURN_HOST:443?transport=tcp","turns:YOUR_TURN_HOST:443?transport=tcp"],username:"USER",credential:"PASS"}]}};
-*/
+window.BITSTRIKE_PEER={config:{iceServers:[
+{urls:"stun:stun.l.google.com:19302"},
+{urls:"stun:stun.relay.metered.ca:80"},
+{urls:["turns:bitstrike.metered.live:443?transport=tcp","turn:bitstrike.metered.live:443?transport=tcp","turn:bitstrike.metered.live:80?transport=tcp","turn:bitstrike.metered.live:80","turn:bitstrike.metered.live:443"],username:"885f83d8bc2ca2dfefdaf313",credential:"TvOZbUkuR25LoYlZ"}
+]}};
 </script>
 
 <meta charset="utf-8">
